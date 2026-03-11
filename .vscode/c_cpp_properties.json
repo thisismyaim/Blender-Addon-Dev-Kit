@@ -1,0 +1,48 @@
+{
+  "configurations": [
+    {
+      "name": "Mac (Blender)",
+      "includePath": [
+        "/Users/mandeepgill/websites/blender/source",
+        "/Users/mandeepgill/websites/blender/intern",
+        "/Users/mandeepgill/websites/blender/extern",
+        "/Users/mandeepgill/websites/build_darwin",
+        "/Users/mandeepgill/websites/blender/lib/macos_arm64/**/include",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include",
+        "${workspaceFolder}/**"
+      ],
+      "defines": [
+        "WITH_METAL_BACKEND",
+        "MACOSX_DEPLOYMENT_TARGET=11.2",
+        "__LITTLE_ENDIAN__"
+      ],
+      "macFrameworkPath": [
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+      ],
+      "compilerPath": "/usr/bin/c++",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "macos-clang-arm64",
+      "compileCommands": "/Users/mandeepgill/websites/build_darwin/compile_commands.json",
+      "configurationProvider": "ms-vscode.cmake-tools"
+    },
+    {
+      "name": "Win32",
+      "includePath": ["${workspaceFolder}/**"],
+      "defines": ["_DEBUG", "UNICODE", "_UNICODE"],
+      "windowsSdkVersion": "",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "windows-msvc-x64"
+    },
+    {
+      "name": "Linux",
+      "includePath": ["${workspaceFolder}/**"],
+      "defines": [],
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4
+}
